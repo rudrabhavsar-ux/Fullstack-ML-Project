@@ -1,0 +1,9 @@
+venv/
+.git/
+logs/
+mlruns/
+catboost_info/
+__pycache__/
+*.egg-info/
+notebook/
+.ebextensions/
